@@ -1,0 +1,10 @@
+# ninja log v6
+12	62	7785370962536891	CMakeFiles/RTtest.dir/c1/vec3.cpp.obj	a35791e438184e9
+4	303	7786191949072858	CMakeFiles/RTtest.dir/main.cpp.obj	625e08a95788a025
+11	101	7786191711118962	CMakeFiles/RTtest.dir/c1/tool.cpp.obj	23bdec77f22b4ea
+7	290	7786191949112941	CMakeFiles/RTtest.dir/c1/image.cpp.obj	5b2670df41fb38a3
+10	165	7786191820070910	CMakeFiles/RTtest.dir/c1/sphere.cpp.obj	4925909f3aa66eac
+377	573	7786193608374761	RTtest.exe	444f5d2e7e4f483
+21	98	7786191711218970	CMakeFiles/RTtest.dir/c1/hittable.cpp.obj	49533edbddd3999c
+13	89	7786191820100908	CMakeFiles/RTtest.dir/c1/renderer.cpp.obj	87dff501e3634455
+3	376	7786193604638911	CMakeFiles/RTtest.dir/c1/object_manager.cpp.obj	8a39d0176852385d
